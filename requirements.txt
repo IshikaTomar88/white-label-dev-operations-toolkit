@@ -1,3 +1,11 @@
-streamlit>=1.30.0
-pandas>=2.0.0
-xlsxwriter>=3.1.0
+pandas
+numpy
+openpyxl
+xlsxwriter
+streamlit
+requests
+beautifulsoup4
+lxml
+plotly
+opencv-python-headless
+cryptography
